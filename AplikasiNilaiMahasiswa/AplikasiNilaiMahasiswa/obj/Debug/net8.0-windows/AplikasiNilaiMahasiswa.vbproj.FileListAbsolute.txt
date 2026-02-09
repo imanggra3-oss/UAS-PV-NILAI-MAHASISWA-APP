@@ -1,0 +1,16 @@
+C:\Users\Zenbook\Documents\AplikasiNilaiMahasiswa\AplikasiNilaiMahasiswa\bin\Debug\net8.0-windows\AplikasiNilaiMahasiswa.exe
+C:\Users\Zenbook\Documents\AplikasiNilaiMahasiswa\AplikasiNilaiMahasiswa\bin\Debug\net8.0-windows\AplikasiNilaiMahasiswa.deps.json
+C:\Users\Zenbook\Documents\AplikasiNilaiMahasiswa\AplikasiNilaiMahasiswa\bin\Debug\net8.0-windows\AplikasiNilaiMahasiswa.runtimeconfig.json
+C:\Users\Zenbook\Documents\AplikasiNilaiMahasiswa\AplikasiNilaiMahasiswa\bin\Debug\net8.0-windows\AplikasiNilaiMahasiswa.dll
+C:\Users\Zenbook\Documents\AplikasiNilaiMahasiswa\AplikasiNilaiMahasiswa\bin\Debug\net8.0-windows\AplikasiNilaiMahasiswa.pdb
+C:\Users\Zenbook\Documents\AplikasiNilaiMahasiswa\AplikasiNilaiMahasiswa\obj\Debug\net8.0-windows\AplikasiNilaiMahasiswa.Form1.resources
+C:\Users\Zenbook\Documents\AplikasiNilaiMahasiswa\AplikasiNilaiMahasiswa\obj\Debug\net8.0-windows\AplikasiNilaiMahasiswa.vbproj.GenerateResource.cache
+C:\Users\Zenbook\Documents\AplikasiNilaiMahasiswa\AplikasiNilaiMahasiswa\obj\Debug\net8.0-windows\AplikasiNilaiMahasiswa.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Zenbook\Documents\AplikasiNilaiMahasiswa\AplikasiNilaiMahasiswa\obj\Debug\net8.0-windows\AplikasiNilaiMahasiswa.AssemblyInfoInputs.cache
+C:\Users\Zenbook\Documents\AplikasiNilaiMahasiswa\AplikasiNilaiMahasiswa\obj\Debug\net8.0-windows\AplikasiNilaiMahasiswa.AssemblyInfo.vb
+C:\Users\Zenbook\Documents\AplikasiNilaiMahasiswa\AplikasiNilaiMahasiswa\obj\Debug\net8.0-windows\AplikasiNilaiMahasiswa.vbproj.CoreCompileInputs.cache
+C:\Users\Zenbook\Documents\AplikasiNilaiMahasiswa\AplikasiNilaiMahasiswa\obj\Debug\net8.0-windows\AplikasiNilaiMahasiswa.dll
+C:\Users\Zenbook\Documents\AplikasiNilaiMahasiswa\AplikasiNilaiMahasiswa\obj\Debug\net8.0-windows\refint\AplikasiNilaiMahasiswa.dll
+C:\Users\Zenbook\Documents\AplikasiNilaiMahasiswa\AplikasiNilaiMahasiswa\obj\Debug\net8.0-windows\AplikasiNilaiMahasiswa.pdb
+C:\Users\Zenbook\Documents\AplikasiNilaiMahasiswa\AplikasiNilaiMahasiswa\obj\Debug\net8.0-windows\AplikasiNilaiMahasiswa.genruntimeconfig.cache
+C:\Users\Zenbook\Documents\AplikasiNilaiMahasiswa\AplikasiNilaiMahasiswa\obj\Debug\net8.0-windows\ref\AplikasiNilaiMahasiswa.dll
